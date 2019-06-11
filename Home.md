@@ -7,4 +7,4 @@ Puedes:
 * Multiplicar
 * Dividir
 
-Usa [funciones lambda](Funciones lambda) para las operaciones aritméticas 
+Usa [funciones lambda](Funciones-lambda) para las operaciones aritméticas 
